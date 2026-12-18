@@ -5,44 +5,48 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kellen Carpenter</title>
 <style>
-:root{--felt:#1f4a3a;--felt2:#183b2e;--card:#f6efdf;--ink:#22201c;--muted:#6a6356;--red:#a8322a;--edge:#c9bb9c}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--felt:#10261e;--felt2:#0b1c16;--card:#e8dfca;--ink:#1d1b17;--muted:#5f584b;--red:#9c2d25;--edge:#b5a685}}
-:root[data-theme="dark"]{--felt:#10261e;--felt2:#0b1c16;--card:#e8dfca;--ink:#1d1b17;--muted:#5f584b;--red:#9c2d25;--edge:#b5a685}
+:root{--bg:#fbfaf7;--ink:#1a1a1a;--muted:#6b6b6b;--accent:#b3261e;--line:#e2ded6}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#141414;--ink:#ecebe7;--muted:#9a9a9a;--accent:#e2554b;--line:#2c2c2c}}
+:root[data-theme="dark"]{--bg:#141414;--ink:#ecebe7;--muted:#9a9a9a;--accent:#e2554b;--line:#2c2c2c}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;min-height:100vh;background:var(--felt);background-image:radial-gradient(circle at 50% 30%,var(--felt) 0%,var(--felt2) 100%);color:var(--ink);font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-size:18px;line-height:1.55;overflow-x:hidden;padding:48px 16px}
-a{color:var(--red)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-size:19px;line-height:1.6;overflow-x:hidden}
+a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent)}
+.mono{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace}
 </style>
 </head>
 <body>
-<header style="max-width:560px;margin:0 auto;background:var(--card);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.35);padding:10px">
-<div style="border:2px solid var(--red);border-radius:12px;padding:44px 28px 36px;position:relative;text-align:center">
-<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" style="position:absolute;top:12px;left:12px"><rect x="2" y="2" width="30" height="30" rx="6" fill="none" stroke="#a8322a" stroke-width="2"/><circle cx="11" cy="11" r="3" fill="#a8322a"/><circle cx="17" cy="17" r="3" fill="#a8322a"/><circle cx="23" cy="23" r="3" fill="#a8322a"/></svg>
-<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" style="position:absolute;bottom:12px;right:12px;transform:rotate(180deg)"><rect x="2" y="2" width="30" height="30" rx="6" fill="none" stroke="#a8322a" stroke-width="2"/><circle cx="11" cy="11" r="3" fill="#a8322a"/><circle cx="17" cy="17" r="3" fill="#a8322a"/><circle cx="23" cy="23" r="3" fill="#a8322a"/></svg>
-<h1 style="margin:8px 0 6px;font-size:40px;line-height:1.1;font-weight:normal;font-variant:small-caps;letter-spacing:.04em">Kellen Carpenter</h1>
-<div style="width:64px;height:2px;background:#a8322a;margin:14px auto 18px"></div>
-<p style="margin:0 0 22px;font-size:21px;font-style:italic">I make games and other bits and bobs.</p>
-<p id="contact" data-u="retneprac-nellek" data-d="moc.liamg" style="margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;color:#a8322a">kellencarpenter at gmail dot com</p>
+<header>
+<div style="max-width:620px;margin:0 auto;padding:56px 16px 0">
+<div class="mono" aria-label="Call number" style="display:inline-block;border:1px solid var(--ink);border-radius:3px;padding:6px 10px;font-size:12px;line-height:1.35;letter-spacing:.04em;margin-bottom:44px">CT<br>275<br>.C37<br>2026</div>
+<h1 style="margin:0;font-size:52px;line-height:1.05;font-weight:normal;letter-spacing:-.01em">Kellen Carpenter<span style="color:var(--accent)">.</span></h1>
 </div>
 </header>
 
 <style>
-.wrap{max-width:560px;margin:0 auto}
-.links{text-align:center;padding:24px 0 0}
-.links a{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;color:var(--card);text-decoration:none;border-bottom:1px dotted var(--card);opacity:.85}
-#free-lance-design{display:none;margin-top:24px;background:var(--card);border-radius:18px;padding:28px 24px 20px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.wrap{max-width:620px;margin:0 auto;padding:0 16px}
+.bio{margin:28px 0 0;font-size:21px}
+.contact{margin:28px 0 0;font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;font-size:15px;color:var(--muted)}
+.contact a{color:var(--ink)}
+.orn{color:var(--accent);text-align:center;font-size:22px;margin:56px 0 0;letter-spacing:.2em}
+.fn{font-size:15px;color:var(--muted);margin:24px 0 0;text-align:center}
+.fn a{color:var(--muted);border-bottom:1px dotted var(--muted)}
+#free-lance-design{display:none;border-top:1px solid var(--line);margin-top:40px;padding:28px 0 8px}
 #free-lance-design:target{display:block}
-#free-lance-design h2{margin:0 0 4px;font-size:26px;font-weight:normal;font-variant:small-caps;letter-spacing:.04em}
+#free-lance-design h2{margin:0 0 4px;font-size:26px;font-weight:normal}
 #free-lance-design p{margin:0 0 16px;color:var(--muted);font-size:16px}
 .lance{width:100%;height:auto;display:block}
-.lance text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:13px;fill:var(--ink)}
+.lance text{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;font-size:12px;fill:var(--ink)}
 .lance .ln{stroke:var(--muted);stroke-width:1}
 .lance .wood{fill:none;stroke:var(--ink);stroke-width:2}
-footer{text-align:center;padding:36px 0 8px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:13px;color:var(--card);opacity:.6}
+footer{max-width:620px;margin:0 auto;padding:56px 16px 48px;font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;font-size:12px;color:var(--muted)}
 </style>
-<section>
-<div class="wrap">
-<div class="links"><a href="#free-lance-design">Free Lance Design</a></div>
+<main class="wrap">
+<p class="bio">Kellen Carpenter is a writer, librarian, and academic who sometimes makes things to share.</p>
+<p class="contact">Write: <span id="contact" data-u="retneprac-nellek" data-d="moc.liamg">kellencarpenter at gmail dot com</span></p>
+
+<p class="orn" aria-hidden="true">⁂</p>
+<p class="fn">Also available: <a href="#free-lance-design">Free Lance Design</a></p>
 
 <div id="free-lance-design">
 <h2>Free Lance Design</h2>
@@ -57,14 +61,13 @@ footer{text-align:center;padding:36px 0 8px;font-family:system-ui,-apple-system,
 <line class="ln" x1="128" y1="96" x2="150" y2="46"/><text x="128" y="38">Vamplate</text>
 <text x="128" y="20" style="font-size:11px;fill:var(--muted)">(keeps hand attached)</text>
 <line class="ln" x1="300" y1="118" x2="300" y2="62"/><text x="282" y="54">Shaft</text>
-<text x="252" y="36" style="font-size:11px;fill:var(--muted)">(long part, pointy direction →)</text>
+<text x="230" y="36" style="font-size:11px;fill:var(--muted)">(long part, pointy direction →)</text>
 <line class="ln" x1="550" y1="114" x2="550" y2="166"/><text x="530" y="182">Tip</text>
-<text x="490" y="200" style="font-size:11px;fill:var(--muted)">(business end)</text>
+<text x="484" y="200" style="font-size:11px;fill:var(--muted)">(business end)</text>
 </svg>
 <p style="margin-top:12px">Not taking commissions.</p>
 </div>
-</div>
-</section>
+</main>
 
 <footer>© Kellen Carpenter</footer>
 <script>
@@ -72,7 +75,6 @@ footer{text-align:center;padding:36px 0 8px;font-family:system-ui,-apple-system,
 function r(s){return s.split("").reverse().join("").replace("-","")}
 var e=r(p.dataset.u)+"@"+r(p.dataset.d);
 var a=document.createElement("a");a.href="mailto:"+e;a.textContent=e;
-a.style.cssText="color:#a8322a;text-decoration:none;border-bottom:1px solid #a8322a";
 p.textContent="";p.appendChild(a);})();
 </script>
 </body>
